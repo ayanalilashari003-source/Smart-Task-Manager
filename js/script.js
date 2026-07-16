@@ -1164,3 +1164,34 @@ text.includes(value)
 
 
 showFiles();
+
+
+
+
+
+
+// ==========================
+// Splash Screen
+// ==========================
+
+window.addEventListener("load", function () {
+
+    const splashScreen = document.getElementById("splashScreen");
+
+    const mainApp = document.getElementById("mainApp");
+
+    setTimeout(function () {
+
+        splashScreen.classList.add("hide");
+
+        mainApp.style.display = "block";
+
+    }, 2500);
+
+    setTimeout(function () {
+
+        splashScreen.style.display = "none";
+
+    }, 3300);
+
+});
