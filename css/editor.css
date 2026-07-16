@@ -1,0 +1,376 @@
+/* ==========================
+      Text Editor CSS
+========================== */
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",Arial,sans-serif;
+
+}
+
+
+
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:30px 15px;
+
+}
+
+
+
+
+/* Main Container */
+
+
+.editor-container{
+
+
+    width:100%;
+
+    max-width:1100px;
+
+    min-height:600px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.25);
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+
+}
+
+
+
+/* Heading */
+
+
+.editor-container h1{
+
+
+    text-align:center;
+
+    color:#4f46e5;
+
+    font-size:35px;
+
+    letter-spacing:1px;
+
+
+}
+
+
+
+
+/* Title Input */
+
+
+#editorTitle{
+
+
+    width:100%;
+
+    padding:15px 20px;
+
+    border:2px solid #ddd;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:#f8fafc;
+
+    color:#333;
+
+    font-size:18px;
+
+
+}
+
+
+
+#editorTitle:focus{
+
+
+    border-color:#667eea;
+
+
+}
+
+
+
+
+#editorTitle::placeholder{
+
+
+    color:#999;
+
+
+}
+
+
+
+
+
+/* Editor Area */
+
+
+#editorArea{
+
+
+    width:100%;
+
+    height:350px;
+
+    resize:none;
+
+    padding:20px;
+
+    border:2px solid #ddd;
+
+    outline:none;
+
+    border-radius:15px;
+
+    background:#f8fafc;
+
+    color:#333;
+
+    font-size:18px;
+
+    line-height:1.6;
+
+
+}
+
+
+
+
+#editorArea:focus{
+
+
+    border-color:#667eea;
+
+
+}
+
+
+
+
+/* Scrollbar */
+
+
+#editorArea::-webkit-scrollbar{
+
+
+    width:8px;
+
+
+}
+
+
+#editorArea::-webkit-scrollbar-thumb{
+
+
+    background:#667eea;
+
+    border-radius:10px;
+
+
+}
+
+
+
+
+
+/* Save Button */
+
+
+#saveEditor{
+
+
+    width:220px;
+
+    margin:auto;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#4f46e5;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+
+}
+
+
+
+
+#saveEditor:hover{
+
+
+    background:#4338ca;
+
+    transform:translateY(-3px);
+
+
+}
+
+
+
+
+/* Back Link */
+
+
+.editor-container a{
+
+
+    text-decoration:none;
+
+    color:#4f46e5;
+
+    text-align:center;
+
+    font-size:17px;
+
+    transition:.3s;
+
+
+}
+
+
+
+
+.editor-container a:hover{
+
+
+    color:#111;
+
+}
+
+
+
+
+/* Dark Mode Support */
+
+
+.dark .editor-container{
+
+
+    background:#1f2937;
+
+
+}
+
+
+
+.dark #editorTitle,
+.dark #editorArea{
+
+
+    background:#111827;
+
+    color:white;
+
+    border-color:#555;
+
+
+}
+
+
+
+.dark .editor-container h1{
+
+
+    color:white;
+
+
+}
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:768px){
+
+
+    .editor-container{
+
+
+        padding:20px;
+
+
+    }
+
+
+
+    .editor-container h1{
+
+
+        font-size:28px;
+
+
+    }
+
+
+
+
+    #editorArea{
+
+
+        height:300px;
+
+
+    }
+
+
+
+    #saveEditor{
+
+
+        width:100%;
+
+
+    }
+
+
+}
